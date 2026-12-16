@@ -47,7 +47,7 @@ export default function RootLayout({
       lang="en"
       className={`${cormorant.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} antialiased`}
     >
-      <body className="bg-obsidian text-platinum selection:bg-cobalt selection:text-platinum overflow-x-hidden">
+      <body className="bg-obsidian text-platinum selection:bg-cobalt selection:text-platinum overflow-x-clip">
         {children}
       </body>
     </html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#050608"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- BMW M-Motorsport Tri-Color Stripes (Light Blue, Dark Cobalt Blue, Motorsport Red) -->
+  <path d="M9 46 L18 18 H24.5 L15.5 46 Z" fill="#1e88ff"/>
+  <path d="M16.5 46 L25.5 18 H32 L23 46 Z" fill="#004fb6"/>
+  <path d="M24 46 L33 18 H39.5 L30.5 46 Z" fill="#e11d48"/>
+  <!-- Bold Motorsport M Monogram -->
+  <path d="M35.5 46 L40.5 18 H46 L48.8 31.5 L54.5 18 H59.5 L57 46 H52.4 L54 27.5 L49.4 39 H46.4 L43.4 27.5 L40.2 46 Z" fill="#f3f6fa"/>
+</svg>
