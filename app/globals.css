@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-obsidian: #050608;
+  --color-charcoal: #0b0e14;
+  --color-carbon: #121720;
+  --color-cobalt: #0057b8;
+  --color-electric-blue: #1e88ff;
+  --color-silver: #cfd6de;
+  --color-platinum: #f3f6fa;
+  --color-m-red: #e11d48;
+
+  --font-display: var(--font-display), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  background-color: #050608;
+  color: #f3f6fa;
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #050608;
+  color: #f3f6fa;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #050608;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b2433;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1e88ff;
+}
+
+/* Editorial hairlines & cobalt glow */
+.hairline-silver {
+  border-color: rgba(207, 214, 222, 0.16);
+}
+
+.glow-cobalt {
+  box-shadow: 0 0 65px -15px rgba(30, 136, 255, 0.48);
+}
+
+.cinema-vignette {
+  background: radial-gradient(
+    ellipse at center,
+    transparent 35%,
+    rgba(5, 6, 8, 0.7) 80%,
+    rgba(5, 6, 8, 0.96) 100%
+  );
+}
+
+@keyframes speed-streak {
+  0% {
+    transform: translateX(-120%) skewX(-24deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.55;
+  }
+  80% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateX(220%) skewX(-24deg);
+    opacity: 0;
+  }
+}
+
+.animate-speed-streak {
+  animation: speed-streak 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-speed-streak {
+    animation: none;
+  }
+}
